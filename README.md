@@ -22,7 +22,7 @@
 </a>
 </p>
 
-An open source design system for Angular 21. It has 129 documented components, and every component page is checked for accessibility in light and dark. The build fails if a text or control colour drops below its contrast limit.
+An open source design system for Angular 21. It has 108 components and 21 ready-made patterns, and every component page is checked for accessibility in light and dark. The build fails if a text or control colour drops below its contrast limit.
 
 <!-- latest:start -->
 **Latest change:** [Keep guide pages within the screen on small phones](https://github.com/pardeep-k/plyra-ui/commit/518e1c7321896076419d1cb6a3e2028f9ce95a25) on 30 December 2026
