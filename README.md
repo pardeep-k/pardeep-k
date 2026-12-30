@@ -1,24 +1,56 @@
-# Hi, I'm Pardeep K 👋
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg">
+  <img src="assets/live-light.svg" width="100%" alt="Pardeep Kumar. The name is cut into 100 strips, one per day, and the days with GitHub activity move.">
+</picture>
+</p>
 
-I'm a full stack developer with expertise in Angular, JavaScript, TypeScript, Node.js, PHP, CodeIgniter, Laravel, HTML, CSS, SCSS, Web Accessibility, CI/CD, and Jenkins. With over 5 years of experience in the industry, I have worked on a variety of projects, ranging from small websites to large enterprise-level applications.
+**Full stack developer with 8+ years of experience in Angular, React, NestJS and .NET.** I build web products end to end: the interface people use, the API behind it, and the tests that keep both working. I've built booking systems, admin panels, online payments and design systems.
 
-## Current Project
+**Have a project in mind?** Email me at [pardeep.builds@gmail.com](mailto:pardeep.builds@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/pardeep-builds).
 
-I am currently working on an Angular project using nx mono repo. I am responsible for building reusable components, implementing state management with NgRx, integrating APIs, and ensuring the application meets the requirements for performance, accessibility, and security. In addition, I work closely with the UX/UI team to ensure that the application provides a seamless and intuitive user experience.
+## What I'm building
 
-## Approach to Programming
+### [Plyra](https://github.com/pardeep-k/plyra-ui)
 
-I approach programming with a focus on creating clean, efficient, and maintainable code. I follow best practices such as SOLID principles, design patterns, and code reviews to ensure that the codebase is scalable, modular, and easy to maintain. I prefer to use Angular as my primary framework due to its powerful features such as dependency injection, observables, and component-based architecture. However, I am always willing to learn new languages and frameworks to achieve my goals.
+<p>
+<a href="https://github.com/pardeep-k/plyra-ui">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/plyra-dark.svg">
+    <img src="assets/plyra-light.svg" width="100%" alt="Plyra, an Angular design system. The same small form is shown in light, dark, high contrast light and high contrast dark themes.">
+  </picture>
+</a>
+</p>
 
-## About Me
+An open source design system for Angular 21. It has 129 documented components, and every component page is checked for accessibility in light and dark. The build fails if a text or control colour drops below its contrast limit.
 
-As a full stack developer, I have experience building real-time applications, customizable applications, and CRMs. I am familiar with the full software development lifecycle, from requirements gathering and design to development, testing, deployment, and maintenance. I am passionate about delivering high-quality software that meets the needs of end-users and business stakeholders.
+<!-- latest:start -->
+**Latest change:** [Keep guide pages within the screen on small phones](https://github.com/pardeep-k/plyra-ui/commit/518e1c7321896076419d1cb6a3e2028f9ce95a25) on 30 December 2026
+<!-- latest:end -->
 
-## Contact Me
+[See the components](https://plyra-ui.vercel.app) or [read the code](https://github.com/pardeep-k/plyra-ui)
 
-Feel free to reach out to me at pardeepfedev@gmail.com if you have any questions or would like to collaborate on a project. You can also find me on [LinkedIn](https://www.linkedin.com/in/pardeep-dhiman) and [Twitter](https://twitter.com/pardeepfedev). I am open to freelance opportunities, remote work, or full-time positions.
+### BookingVera
 
-<!---
-pardeepkdev/pardeepkdev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bookingvera-dark.svg">
+  <img src="assets/bookingvera-light.svg" width="100%" alt="BookingVera, an appointment booking product. A day view shows bookings for a court, a treatment room and a car wash bay, with one slot just booked.">
+</picture>
+</p>
+
+Appointment booking for sports venues, salons, physios and car detailers. Owners set their hours, prices and holidays, and customers book from a link. Built with Angular, NestJS and PostgreSQL. It's in development and the code is private, but I'm happy to walk you through it.
+
+## What I work with
+
+| Area | Tools |
+| :-- | :-- |
+| **Front end** | Angular, React, TypeScript, NgRx, accessibility |
+| **Back end** | NestJS, Node.js, .NET, C#, GraphQL, PHP, Laravel |
+| **Data and cloud** | PostgreSQL, Entity Framework Core, Azure |
+| **Payments** | Stripe, Razorpay |
+| **Testing** | Playwright, Jest |
+
+## Work with me
+
+I'm open to freelance projects, from a single feature or fix to a full build. I'm based in India (UTC+5:30) and work remotely. Send me [a short email](mailto:pardeep.builds@gmail.com) about what you need, and I'll reply with questions or a plan.
