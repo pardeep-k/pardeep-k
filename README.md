@@ -25,7 +25,7 @@
 An open source design system for Angular 21. It has 108 components and 21 ready-made patterns, and every component page is checked for accessibility in light and dark. The build fails if a text or control colour drops below its contrast limit.
 
 <!-- latest:start -->
-**Latest change:** [Use Poppins as the default font and prepare 1.2.0 (\#11)](https://github.com/pardeep-k/plyra-ui/commit/01ad26c5b6a478906b02ac5a0a35565e0b4dc23f) on 31 December 2026
+**Latest change:** [Add ng add and theme presets, and prepare 1.3.0](https://github.com/pardeep-k/plyra-ui/commit/bc6d70b7c646a4b31cdb15cde265906d54bc3675) on 1 January 2027
 <!-- latest:end -->
 
 [See the components](https://plyra-ui.vercel.app) or [read the code](https://github.com/pardeep-k/plyra-ui)
